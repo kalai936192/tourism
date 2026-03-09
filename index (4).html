@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dream Travel Tourism</title>
+
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+text-align:center;
+}
+
+header{
+background:linear-gradient(to right,#2aa4b8,#2c7fb8);
+color:white;
+padding:30px;
+}
+
+nav{
+background:#444;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:30px;
+}
+
+.places{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.place{
+background:white;
+border-radius:8px;
+box-shadow:0 0 5px gray;
+width:300px;
+}
+
+.place img{
+width:100%;
+border-radius:8px 8px 0 0;
+}
+
+.place p{
+background:#333;
+color:white;
+padding:10px;
+margin:0;
+}
+
+.video{
+margin-top:20px;
+}
+
+.reviews{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.review{
+background:white;
+padding:20px;
+width:250px;
+border-radius:8px;
+box-shadow:0 0 5px gray;
+}
+
+.booking{
+margin-top:20px;
+}
+
+.booking input, .booking textarea{
+width:200px;
+padding:8px;
+margin:5px;
+}
+
+button{
+background:#4CAF50;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Dream Travel Tourism</h1>
+<p>Explore the World With Us</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Places</a>
+<a href="#">Video</a>
+<a href="#">Reviews</a>
+<a href="#">Booking</a>
+</nav>
+
+<section>
+<h2>Welcome to Our Tourism Website</h2>
+<p>Discover beautiful destinations and plan your next trip.</p>
+</section>
+
+<section class="places">
+
+<div class="place">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Statue_of_Liberty%2C_NY.jpg">
+<p>Statue of Liberty - USA</p>
+</div>
+
+<div class="place">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg">
+<p>Eiffel Tower - France</p>
+</div>
+
+<div class="place">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Mount_Fuji_from_Yamanaka.jpg">
+<p>Mount Fuji - Japan</p>
+</div>
+
+</section>
+
+<section class="video">
+
+<h2>Watch Our Travel Video</h2>
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/Scxs7L0vhZ4">
+</iframe>
+
+</section>
+
+<section>
+
+<h2>Visitor Reviews</h2>
+
+<div class="reviews">
+
+<div class="review">
+<p>"Incredible experience! Loved every moment."</p>
+<b>- Arun</b>
+</div>
+
+<div class="review">
+<p>"Best travel website! Very helpful."</p>
+<b>- Priya</b>
+</div>
+
+<div class="review">
+<p>"Fantastic trip! Highly recommend."</p>
+<b>- Rahul</b>
+</div>
+
+</div>
+
+</section>
+
+<section class="booking">
+
+<h2>Book Your Trip</h2>
+
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Email"><br>
+<input type="text" placeholder="Destination"><br>
+<textarea placeholder="Message"></textarea><br>
+<button>Book Now</button>
+
+</section>
+
+</body>
+</html>
